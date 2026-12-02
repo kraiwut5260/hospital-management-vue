@@ -1,0 +1,62 @@
+[
+  {
+    "id": "q-001",
+    "ticket": "A-012",
+    "patientId": "pt-001",
+    "appointmentId": "apt-001",
+    "department": "อายุรกรรม",
+    "roomId": "room-01",
+    "priority": "ปกติ",
+    "status": "called",
+    "issuedAt": "2026-08-19T08:42:00",
+    "calledAt": "2026-08-19T09:01:00"
+  },
+  {
+    "id": "q-002",
+    "ticket": "A-013",
+    "patientId": "pt-002",
+    "appointmentId": "apt-002",
+    "department": "อายุรกรรม",
+    "roomId": "room-01",
+    "priority": "ปกติ",
+    "status": "waiting",
+    "issuedAt": "2026-08-19T08:55:00",
+    "calledAt": null
+  },
+  {
+    "id": "q-003",
+    "ticket": "E-003",
+    "patientId": "pt-005",
+    "appointmentId": "apt-005",
+    "department": "ฉุกเฉิน",
+    "roomId": "room-04",
+    "priority": "ฉุกเฉิน",
+    "status": "in-service",
+    "issuedAt": "2026-08-19T08:18:00",
+    "calledAt": "2026-08-19T08:20:00"
+  },
+  {
+    "id": "q-004",
+    "ticket": "P-007",
+    "patientId": "pt-004",
+    "appointmentId": "apt-003",
+    "department": "กุมารเวชกรรม",
+    "roomId": "room-03",
+    "priority": "ปกติ",
+    "status": "waiting",
+    "issuedAt": "2026-08-19T09:10:00",
+    "calledAt": null
+  },
+  {
+    "id": "q-005",
+    "ticket": "S-004",
+    "patientId": "pt-003",
+    "appointmentId": "apt-004",
+    "department": "ศัลยกรรม",
+    "roomId": "room-02",
+    "priority": "ปกติ",
+    "status": "done",
+    "issuedAt": "2026-08-19T10:20:00",
+    "calledAt": "2026-08-19T10:58:00"
+  }
+]

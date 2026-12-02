@@ -1,0 +1,83 @@
+[
+  {
+    "id": "acc-001",
+    "docNo": "INV-260819-001",
+    "type": "invoice",
+    "patientId": "pt-003",
+    "visitNo": "VN-260819-004",
+    "date": "2026-08-19",
+    "items": [
+      { "name": "ค่าแพทย์", "amount": 400 },
+      { "name": "ค่าทำแผล/ตัดไหม", "amount": 250 }
+    ],
+    "discount": 0,
+    "paid": 650,
+    "method": "เงินสด",
+    "status": "paid",
+    "rightId": "right-pay"
+  },
+  {
+    "id": "acc-002",
+    "docNo": "INV-260819-002",
+    "type": "invoice",
+    "patientId": "pt-001",
+    "visitNo": "VN-260819-001",
+    "date": "2026-08-19",
+    "items": [
+      { "name": "ค่าแพทย์", "amount": 500 },
+      { "name": "ค่ายา Metformin", "amount": 96 },
+      { "name": "ค่าแล็บ FPG", "amount": 120 }
+    ],
+    "discount": 686,
+    "paid": 30,
+    "method": "บัตรทอง",
+    "status": "paid",
+    "rightId": "right-nhso"
+  },
+  {
+    "id": "acc-003",
+    "docNo": "INV-260819-003",
+    "type": "invoice",
+    "patientId": "pt-005",
+    "visitNo": "VN-260819-003",
+    "date": "2026-08-19",
+    "items": [
+      { "name": "ค่าห้องฉุกเฉิน", "amount": 1200 },
+      { "name": "EKG", "amount": 400 },
+      { "name": "Troponin", "amount": 850 }
+    ],
+    "discount": 1960,
+    "paid": 490,
+    "method": "บริษัท",
+    "status": "pending",
+    "rightId": "right-company"
+  },
+  {
+    "id": "acc-004",
+    "docNo": "EXP-260801-014",
+    "type": "expense",
+    "patientId": null,
+    "visitNo": null,
+    "date": "2026-08-01",
+    "items": [{ "name": "จัดซื้อยา Paracetamol", "amount": 8500 }],
+    "discount": 0,
+    "paid": 8500,
+    "method": "โอน",
+    "status": "paid",
+    "rightId": null
+  },
+  {
+    "id": "acc-005",
+    "docNo": "EXP-260810-021",
+    "type": "expense",
+    "patientId": null,
+    "visitNo": null,
+    "date": "2026-08-10",
+    "items": [{ "name": "บำรุงรักษา EKG", "amount": 3200 }],
+    "discount": 0,
+    "paid": 3200,
+    "method": "โอน",
+    "status": "paid",
+    "rightId": null
+  }
+]

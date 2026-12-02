@@ -1,0 +1,57 @@
+[
+  {
+    "id": "right-nhso",
+    "code": "NHSO",
+    "name": "บัตรทอง (สปสช.)",
+    "payer": "สำนักงานหลักประกันสุขภาพแห่งชาติ",
+    "coveragePercent": 100,
+    "copay": 30,
+    "requiresAuth": false,
+    "status": "active",
+    "note": "สิทธิหลักประกันสุขภาพถ้วนหน้า"
+  },
+  {
+    "id": "right-sso",
+    "code": "SSO",
+    "name": "ประกันสังคม",
+    "payer": "สำนักงานประกันสังคม",
+    "coveragePercent": 100,
+    "copay": 0,
+    "requiresAuth": true,
+    "status": "active",
+    "note": "ต้องตรวจสอบสถานะผู้ประกันตน"
+  },
+  {
+    "id": "right-pay",
+    "code": "SELF",
+    "name": "ชำระเงินเอง",
+    "payer": "ผู้ป่วย",
+    "coveragePercent": 0,
+    "copay": 0,
+    "requiresAuth": false,
+    "status": "active",
+    "note": "คิดตามราคาโรงพยาบาล"
+  },
+  {
+    "id": "right-company",
+    "code": "CORP",
+    "name": "สัญญาบริษัท",
+    "payer": "บริษัท ไทยอินดัสตรี จำกัด",
+    "coveragePercent": 80,
+    "copay": 0,
+    "requiresAuth": true,
+    "status": "active",
+    "note": "วงเงิน 30,000 บาท/ปี"
+  },
+  {
+    "id": "right-csmbs",
+    "code": "CSMBS",
+    "name": "สวัสดิการข้าราชการ",
+    "payer": "กรมบัญชีกลาง",
+    "coveragePercent": 100,
+    "copay": 0,
+    "requiresAuth": true,
+    "status": "active",
+    "note": "เบิกตรง"
+  }
+]

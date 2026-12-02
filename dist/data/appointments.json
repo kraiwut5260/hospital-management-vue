@@ -1,0 +1,68 @@
+[
+  {
+    "id": "apt-001",
+    "patientId": "pt-001",
+    "doctorId": "emp-001",
+    "roomId": "room-01",
+    "date": "2026-08-19",
+    "time": "09:00",
+    "type": "ติดตามอาการ",
+    "chiefComplaint": "เบาหวาน ความดัน",
+    "status": "checked-in"
+  },
+  {
+    "id": "apt-002",
+    "patientId": "pt-002",
+    "doctorId": "emp-001",
+    "roomId": "room-01",
+    "date": "2026-08-19",
+    "time": "09:30",
+    "type": "ตรวจใหม่",
+    "chiefComplaint": "ไอ ไข้ 3 วัน",
+    "status": "waiting"
+  },
+  {
+    "id": "apt-003",
+    "patientId": "pt-004",
+    "doctorId": "emp-003",
+    "roomId": "room-03",
+    "date": "2026-08-19",
+    "time": "10:00",
+    "type": "วัคซีน",
+    "chiefComplaint": "ฉีดวัคซีนตามนัด",
+    "status": "booked"
+  },
+  {
+    "id": "apt-004",
+    "patientId": "pt-003",
+    "doctorId": "emp-002",
+    "roomId": "room-02",
+    "date": "2026-08-19",
+    "time": "11:00",
+    "type": "หลังผ่าตัด",
+    "chiefComplaint": "ติดตามแผลผ่าตัดไส้เลื่อน",
+    "status": "completed"
+  },
+  {
+    "id": "apt-005",
+    "patientId": "pt-005",
+    "doctorId": "emp-001",
+    "roomId": "room-04",
+    "date": "2026-08-19",
+    "time": "08:20",
+    "type": "ฉุกเฉิน",
+    "chiefComplaint": "เจ็บหน้าอก",
+    "status": "in-room"
+  },
+  {
+    "id": "apt-006",
+    "patientId": "pt-002",
+    "doctorId": "emp-001",
+    "roomId": "room-01",
+    "date": "2026-08-26",
+    "time": "09:00",
+    "type": "ติดตามอาการ",
+    "chiefComplaint": "ตรวจผลแล็บ",
+    "status": "booked"
+  }
+]

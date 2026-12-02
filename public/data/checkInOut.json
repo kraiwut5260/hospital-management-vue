@@ -1,0 +1,54 @@
+[
+  {
+    "id": "cio-001",
+    "visitNo": "VN-260819-001",
+    "patientId": "pt-001",
+    "appointmentId": "apt-001",
+    "type": "OPD",
+    "checkInAt": "2026-08-19T08:40:00",
+    "checkOutAt": null,
+    "checkInBy": "emp-008",
+    "roomId": "room-01",
+    "status": "in-hospital",
+    "note": "วัดสัญญาณชีพแล้ว"
+  },
+  {
+    "id": "cio-002",
+    "visitNo": "VN-260819-002",
+    "patientId": "pt-002",
+    "appointmentId": "apt-002",
+    "type": "OPD",
+    "checkInAt": "2026-08-19T08:54:00",
+    "checkOutAt": null,
+    "checkInBy": "emp-004",
+    "roomId": "room-01",
+    "status": "in-hospital",
+    "note": "รอเรียกคิว"
+  },
+  {
+    "id": "cio-003",
+    "visitNo": "VN-260819-003",
+    "patientId": "pt-005",
+    "appointmentId": "apt-005",
+    "type": "ER",
+    "checkInAt": "2026-08-19T08:18:00",
+    "checkOutAt": null,
+    "checkInBy": "emp-005",
+    "roomId": "room-04",
+    "status": "in-hospital",
+    "note": "TRIAGE ระดับ 2"
+  },
+  {
+    "id": "cio-004",
+    "visitNo": "VN-260819-004",
+    "patientId": "pt-003",
+    "appointmentId": "apt-004",
+    "type": "OPD",
+    "checkInAt": "2026-08-19T10:18:00",
+    "checkOutAt": "2026-08-19T11:40:00",
+    "checkInBy": "emp-004",
+    "roomId": "room-02",
+    "status": "discharged",
+    "note": "ตัดไหม กลับบ้าน"
+  }
+]

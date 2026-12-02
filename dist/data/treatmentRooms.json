@@ -1,0 +1,68 @@
+[
+  {
+    "id": "room-01",
+    "code": "OPD-A1",
+    "name": "ห้องตรวจอายุรกรรม 1",
+    "type": "OPD",
+    "department": "อายุรกรรม",
+    "doctorId": "emp-001",
+    "capacity": 1,
+    "status": "busy",
+    "equipment": "เครื่องวัดความดัน, EKG"
+  },
+  {
+    "id": "room-02",
+    "code": "OPD-S1",
+    "name": "ห้องตรวจศัลยกรรม 1",
+    "type": "OPD",
+    "department": "ศัลยกรรม",
+    "doctorId": "emp-002",
+    "capacity": 1,
+    "status": "available",
+    "equipment": "ชุดทำแผล, ไฟส่อง"
+  },
+  {
+    "id": "room-03",
+    "code": "OPD-P1",
+    "name": "ห้องตรวจกุมาร 1",
+    "type": "OPD",
+    "department": "กุมารเวชกรรม",
+    "doctorId": "emp-003",
+    "capacity": 1,
+    "status": "available",
+    "equipment": "เครื่องชั่งเด็ก, Pulse oximeter"
+  },
+  {
+    "id": "room-04",
+    "code": "ER-1",
+    "name": "ห้องฉุกเฉิน 1",
+    "type": "ER",
+    "department": "ฉุกเฉิน",
+    "doctorId": "emp-001",
+    "capacity": 4,
+    "status": "busy",
+    "equipment": "Defibrillator, Monitor, Oxygen"
+  },
+  {
+    "id": "room-05",
+    "code": "TR-1",
+    "name": "ห้องหัตถการ 1",
+    "type": "Procedure",
+    "department": "ศัลยกรรม",
+    "doctorId": "emp-002",
+    "capacity": 1,
+    "status": "cleaning",
+    "equipment": "Minor surgery set"
+  },
+  {
+    "id": "room-06",
+    "code": "WARD-201",
+    "name": "หอผู้ป่วยใน 201",
+    "type": "IPD",
+    "department": "อายุรกรรม",
+    "doctorId": "emp-001",
+    "capacity": 6,
+    "status": "available",
+    "equipment": "เตียง 6, Monitor 2"
+  }
+]

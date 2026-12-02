@@ -1,0 +1,74 @@
+[
+  {
+    "id": "med-001",
+    "code": "MED-PARA500",
+    "name": "Paracetamol 500 mg",
+    "category": "ยาแก้ปวด/ลดไข้",
+    "unit": "tab",
+    "stock": 2400,
+    "reorderLevel": 400,
+    "price": 2.5,
+    "expiry": "2027-04-30",
+    "status": "active"
+  },
+  {
+    "id": "med-002",
+    "code": "MED-METF500",
+    "name": "Metformin 500 mg",
+    "category": "เบาหวาน",
+    "unit": "tab",
+    "stock": 860,
+    "reorderLevel": 300,
+    "price": 3.2,
+    "expiry": "2027-01-15",
+    "status": "active"
+  },
+  {
+    "id": "med-003",
+    "code": "MED-AMLO5",
+    "name": "Amlodipine 5 mg",
+    "category": "ความดัน",
+    "unit": "tab",
+    "stock": 120,
+    "reorderLevel": 200,
+    "price": 4.0,
+    "expiry": "2026-12-01",
+    "status": "low"
+  },
+  {
+    "id": "med-004",
+    "code": "MED-AMOX500",
+    "name": "Amoxicillin 500 mg",
+    "category": "ยาปฏิชีวนะ",
+    "unit": "cap",
+    "stock": 540,
+    "reorderLevel": 150,
+    "price": 5.5,
+    "expiry": "2027-06-20",
+    "status": "active"
+  },
+  {
+    "id": "med-005",
+    "code": "MED-ASA81",
+    "name": "Aspirin 81 mg",
+    "category": "หัวใจและหลอดเลือด",
+    "unit": "tab",
+    "stock": 300,
+    "reorderLevel": 100,
+    "price": 1.8,
+    "expiry": "2027-09-01",
+    "status": "active"
+  },
+  {
+    "id": "med-006",
+    "code": "MED-ORS",
+    "name": "ORS powder",
+    "category": "สารน้ำ/อิเล็กโทรไลต์",
+    "unit": "sachet",
+    "stock": 80,
+    "reorderLevel": 120,
+    "price": 8.0,
+    "expiry": "2026-11-30",
+    "status": "low"
+  }
+]

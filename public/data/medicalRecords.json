@@ -1,0 +1,66 @@
+[
+  {
+    "id": "mr-001",
+    "patientId": "pt-001",
+    "visitNo": "VN-260819-001",
+    "doctorId": "emp-001",
+    "date": "2026-08-19",
+    "diagnosis": "E11.9 Type 2 DM, I10 Hypertension",
+    "soap": {
+      "subjective": "มาติดตามเบาหวาน น้ำตาลที่บ้าน 140-180",
+      "objective": "BP 138/86, BMI 27.4, FPG 162",
+      "assessment": "T2DM ยังไม่ถึงเป้า, HT controlled borderline",
+      "plan": "ปรับ Metformin, นัด 1 เดือน, ตรวจ HbA1c"
+    },
+    "icd10": ["E11.9", "I10"],
+    "status": "signed"
+  },
+  {
+    "id": "mr-002",
+    "patientId": "pt-003",
+    "visitNo": "VN-260819-004",
+    "doctorId": "emp-002",
+    "date": "2026-08-19",
+    "diagnosis": "Follow-up hernia repair",
+    "soap": {
+      "subjective": "แผลไม่เจ็บ เดินได้",
+      "objective": "แผลแห้ง ไม่บวมแดง",
+      "assessment": "Post-op day 10 good healing",
+      "plan": "ตัดไหม ออกจาก OPD"
+    },
+    "icd10": ["Z48.0"],
+    "status": "signed"
+  },
+  {
+    "id": "mr-003",
+    "patientId": "pt-005",
+    "visitNo": "VN-260819-003",
+    "doctorId": "emp-001",
+    "date": "2026-08-19",
+    "diagnosis": "Chest pain, r/o ACS",
+    "soap": {
+      "subjective": "เจ็บอกซ้ายร้าวไหล่ 20 นาที",
+      "objective": "BP 162/94, HR 102, EKG sinus tachy, Troponin pending",
+      "assessment": "Possible NSTE-ACS",
+      "plan": "Monitor, ASA, Enoxaparin, lab, admit CCU if positive"
+    },
+    "icd10": ["R07.4", "I20.9"],
+    "status": "draft"
+  },
+  {
+    "id": "mr-004",
+    "patientId": "pt-002",
+    "visitNo": "VN-260819-002",
+    "doctorId": "emp-001",
+    "date": "2026-08-19",
+    "diagnosis": "URI",
+    "soap": {
+      "subjective": "ไข้ ไอ น้ำมูก 3 วัน",
+      "objective": "T 37.8, pharynx mildly injected, lung clear",
+      "assessment": "Viral URI",
+      "plan": "Symptomatic Rx, นัดถ้าไม่ดีขึ้น"
+    },
+    "icd10": ["J06.9"],
+    "status": "draft"
+  }
+]
